@@ -1,0 +1,17 @@
+{
+  "name": "Night Chat",
+  "short_name": "NightChat",
+  "description": "A minimal dark chat interface built with React and Vite.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#121212",
+  "icons": [
+    {
+      "src": "/pwa-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
